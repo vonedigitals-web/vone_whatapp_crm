@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgBlack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#18181b" />
+    </linearGradient>
+    <filter id="darkShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <!-- Squircle Deep Black Base Badge -->
+  <rect x="16" y="16" width="480" height="480" rx="128" fill="url(#bgBlack)" filter="url(#darkShadow)" />
+  <rect x="16" y="16" width="480" height="480" rx="128" fill="none" stroke="#27272a" stroke-width="4" stroke-opacity="0.8" />
+
+  <!-- VOne Stylized Monogram Wings -->
+  <g transform="translate(256, 266) scale(0.92) translate(-256, -256)">
+    <!-- Main Left Wing -->
+    <path d="M 98 166 L 192 216 L 250 380 L 190 292 L 180 236 L 98 166 Z" fill="#FFFFFF" />
+    <!-- Dynamic Inner Left Chevron -->
+    <path d="M 180 236 L 250 344 L 298 236 L 284 226 L 250 300 L 190 220 Z" fill="#FFFFFF" />
+    <!-- Main Right Wing with Sharp Notch -->
+    <path d="M 414 142 C 370 200 320 230 308 214 C 304 216 312 242 250 380 L 308 280 L 414 142 Z" fill="#FFFFFF" />
+  </g>
+</svg>

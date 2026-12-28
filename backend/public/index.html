@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOne CRM - WhatsApp Business Solution</title>
+  <meta name="description" content="VOne CRM - The all-in-one WhatsApp Business CRM platform. Manage conversations, automate responses, and grow your business." />
+  <script>
+    window.addEventListener('error', function(e) {
+      if (e.message && (e.message.indexOf('startTime') !== -1 || e.message.indexOf('reportAllChanges') !== -1)) {
+        e.preventDefault && e.preventDefault();
+        e.stopImmediatePropagation && e.stopImmediatePropagation();
+        return true;
+      }
+    }, true);
+    window.addEventListener('unhandledrejection', function(e) {
+      if (e.reason && (String(e.reason).indexOf('startTime') !== -1 || String(e.reason).indexOf('reportAllChanges') !== -1)) {
+        e.preventDefault && e.preventDefault();
+        return true;
+      }
+    });
+  </script>
+  <link rel="icon" type="image/png" href="/favicon.png?v=10" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=10" />
+  <link rel="shortcut icon" href="/favicon.ico?v=10" />
+  <script type="module" crossorigin src="/assets/index-B5m2JDjV.js"></script>
+  <script type="module" crossorigin src="/assets/main-CoXZZjC5.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-B59F2Uji.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>

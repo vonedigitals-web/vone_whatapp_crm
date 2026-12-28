@@ -1,0 +1,85 @@
+# Environment files & secrets (including .env.example because it holds non-placeholder values locally)
+.env
+.env.*
+backend/.env
+backend/.env.*
+
+# Dependencies & local tooling caches
+**/node_modules/
+**/vendor/
+backend/composer.phar
+backend/.phpunit.result.cache
+backend/bootstrap/cache/*.php
+*.log
+frontend/devlog.txt
+
+# Laravel runtime storage
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/storage/framework/cache/*
+!backend/storage/framework/cache/.gitignore
+backend/storage/framework/sessions/*
+!backend/storage/framework/sessions/.gitignore
+backend/storage/framework/views/*
+!backend/storage/framework/views/.gitignore
+backend/storage/app/*
+!backend/storage/app/.gitignore
+
+# Build outputs, duplicate bundles & large media/archives
+frontend/dist/
+/public/assets/
+/backend/public/assets/
+*.zip
+*.mp4
+
+# Database dumps, contact exports & production logs
+/database.sql
+/backend/database.sql
+*.xlsx
+/prod_log.json
+
+# Deployment / upload / production helper scripts
+deploy_chunk.php
+backend/deploy_chunk.php
+backend/public/deploy_chunk.php
+backend/upload.php
+backend/public/upload.php
+/unzip.php
+/backend/public/unzip.php
+/find_vendor.php
+/deploy_direct.mjs
+/deploy_update.ps1
+/deploy_vendor_chunks.ps1
+/upload_update.mjs
+/upload_vendor.mjs
+/upload_vendor_chunks.ps1
+/make_full_deploy.ps1
+/make_update.ps1
+/make_zip.mjs
+/pack.ps1
+/package_update.cjs
+/package_update.ps1
+/sync_and_pack.cjs
+/check_prod_inv.ps1
+/list_prod_tenants.ps1
+/list_prod_users.ps1
+/scratch_test_contact.ps1
+/test_prod_pdf.ps1
+
+# One-off Meta / Razorpay / API test scripts & scratch artifacts
+/create_order.php
+/payment_server.cjs
+/payment_test.html
+/public/payment_test.html
+/test_*.php
+/test_*.mjs
+/backend/test_*.php
+/backend/test_valid.pdf
+/backend/update_tenant.php
+/backend/verify_pdf.php
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
